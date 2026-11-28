@@ -1,0 +1,4 @@
+Model,Search_Method,Best_Hyperparameters,Best_CV_Accuracy,Best_CV_Accuracy_Percent
+Logistic Regression,GridSearchCV,classifier__C=10,0.8521875,85.22%
+Decision Tree,RandomizedSearchCV,max_depth=5; min_samples_split=10; min_samples_leaf=2; criterion=entropy,0.835,83.50%
+Random Forest,RandomizedSearchCV,n_estimators=100; max_depth=None; min_samples_leaf=1; max_features=sqrt,0.83609375,83.61%

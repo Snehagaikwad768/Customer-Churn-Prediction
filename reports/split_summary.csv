@@ -1,0 +1,4 @@
+Dataset,Total Rows,Churn No (0),Churn Yes (1),No Churn (%),Churn (%)
+Original Dataset,8000,6560,1440,82.0,18.0
+Training Dataset,6400,5248,1152,82.0,18.0
+Testing Dataset,1600,1312,288,82.0,18.0
